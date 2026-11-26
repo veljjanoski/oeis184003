@@ -1,0 +1,26 @@
+formula vs definition (full enumeration)                      58 terms  OK
+formula vs row-by-row count, z = 1..6                        468 terms  OK
+A184003 table (z = 2, divided by 1)                          199 terms  OK
+A237015 table (z = 3, divided by 1)                          112 terms  OK
+A184029 table (z = 3, divided by 8)                          127 terms  OK
+A183986 table (z = 1, divided by 4)                          683 terms  OK
+A183995 column k = 1 (z = 2, divided by 1)                   200 terms  OK
+A183996 column k = 2 (z = 2, divided by 1)                   200 terms  OK
+A183997 column k = 3 (z = 2, divided by 1)                   200 terms  OK
+A183998 column k = 4 (z = 2, divided by 1)                   200 terms  OK
+A183999 column k = 5 (z = 2, divided by 1)                   200 terms  OK
+A184000 column k = 6 (z = 2, divided by 1)                   200 terms  OK
+A184001 column k = 7 (z = 2, divided by 1)                   107 terms  OK
+A184002 column k = 8 (z = 2, divided by 1)                    46 terms  OK
+A184021 column k = 1 (z = 3, divided by 8)                   200 terms  OK
+A184022 column k = 2 (z = 3, divided by 8)                   200 terms  OK
+A184023 column k = 3 (z = 3, divided by 8)                   200 terms  OK
+A184024 column k = 4 (z = 3, divided by 8)                   200 terms  OK
+A184025 column k = 5 (z = 3, divided by 8)                    76 terms  OK
+A184026 column k = 6 (z = 3, divided by 8)                    28 terms  OK
+A184027 column k = 7 (z = 3, divided by 8)                    12 terms  OK
+A184028 column k = 8 (z = 3, divided by 8)                     8 terms  OK
+A183994 diagonal (z = 2, divided by 1)                        10 terms  OK
+A184020 diagonal (z = 3, divided by 8)                         8 terms  OK
+z = 1 formula vs Howroyd's formula in A183986               1521 terms  OK
+ALL CHECKS PASS

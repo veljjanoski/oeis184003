@@ -1,0 +1,22 @@
+A183995 k=1: recurrence of order 9 holds for n <= 259: OK
+A183995 k=1: empirical g.f. equals the formula for n = 1..200: OK
+A183996 k=2: recurrence of order 9 holds for n <= 259: OK
+A183996 k=2: empirical g.f. equals the formula for n = 1..200: OK
+A183997 k=3: recurrence of order 9 holds for n <= 259: OK
+A183997 k=3: empirical g.f. equals the formula for n = 1..200: OK
+A183998 k=4: recurrence of order 9 holds for n <= 259: OK
+A183998 k=4: empirical g.f. equals the formula for n = 1..200: OK
+A183999 k=5: recurrence of order 9 holds for n <= 259: OK
+A183999 k=5: empirical g.f. equals the formula for n = 1..200: OK
+A184000 k=6: recurrence of order 9 holds for n <= 259: OK
+A184000 k=6: empirical g.f. equals the formula for n = 1..200: OK
+A184001 k=7: recurrence of order 9 holds for n <= 259: OK
+A184001 k=7: empirical g.f. equals the formula for n = 1..200: OK
+A184002 k=8: recurrence of order 9 holds for n <= 259: OK
+A184002 k=8: empirical g.f. equals the formula for n = 1..200: OK
+A184021 k=1: recurrence of order 15 holds for n <= 259: OK
+A184022 k=2: recurrence of order 15 holds for n <= 259: OK
+A184023 k=3: recurrence of order 15 holds for n <= 259: OK
+A184024 k=4: recurrence of order 15 holds for n <= 259: OK
+A184025 k=5: recurrence of order 15 holds for n <= 259: OK
+ALL COLUMN LINES TRUE

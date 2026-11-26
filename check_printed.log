@@ -1,0 +1,23 @@
+A237015 xref: None
+A237015 formula: ['Empirical for column k (apparently all rows and columns satisfy the same order 15 linear recurrence):', 'k=1..6: [same linear recurrence of order 15]']
+A183994 Number of (n+1)X(n+1) 0..2 arrays with all 2X2 subblock sums the same. recurrences printed: none
+A183995 Number of (n+1) X 2 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A183996 Number of (n+1) X 3 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A183997 Number of (n+1) X 4 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A183998 Number of (n+1) X 5 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A183999 Number of (n+1) X 6 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A184000 Number of (n+1) X 7 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A184001 Number of (n+1) X 8 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A184002 Number of (n+1) X 9 0..2 arrays with all 2 X 2 subblock sums the same. recurrences printed: ['= P_2']
+A184003 T(n,k)=Number of (n+1)X(k+1) 0..2 arrays with all 2X2 subblock sums th recurrences printed: ['= P_2']
+A184020 1/8 the number of (n+1)X(n+1) 0..3 arrays with all 2X2 subblock sums t recurrences printed: none
+A184021 1/8 the number of (n+1)X2 0..3 arrays with all 2X2 subblock sums the s recurrences printed: ['= P_3']
+A184022 1/8 the number of (n+1)X3 0..3 arrays with all 2X2 subblock sums the s recurrences printed: ['= P_3']
+A184023 1/8 the number of (n+1)X4 0..3 arrays with all 2X2 subblock sums the s recurrences printed: ['= P_3']
+A184024 1/8 the number of (n+1)X5 0..3 arrays with all 2X2 subblock sums the s recurrences printed: ['= P_3']
+A184025 1/8 the number of (n+1)X6 0..3 arrays with all 2X2 subblock sums the s recurrences printed: ['= P_3']
+A184026 1/8 the number of (n+1)X7 0..3 arrays with all 2X2 subblock sums the s recurrences printed: none
+A184027 1/8 the number of (n+1)X8 0..3 arrays with all 2X2 subblock sums the s recurrences printed: none
+A184028 1/8 the number of (n+1)X9 0..3 arrays with all 2X2 subblock sums the s recurrences printed: none
+A184029 T(n,k)=1/8 the number of (n+1)X(k+1) 0..3 arrays with all 2X2 subblock recurrences printed: ['= P_3']
+A237015 T(n,k)=Number of (n+1)X(k+1) 0..3 arrays with the sum of all four elem recurrences printed: none
